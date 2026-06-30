@@ -1,0 +1,2 @@
+# SIGED-certificado-preparatoria-autenticacion-RABL030923HMNMCSA7
+RABL030923HMNMCSA7
